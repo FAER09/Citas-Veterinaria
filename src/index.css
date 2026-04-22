@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.modal-open {
+  overflow: hidden;
+}
+
+.dialog-modal::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
